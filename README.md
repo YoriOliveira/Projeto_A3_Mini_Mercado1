@@ -1,4 +1,6 @@
 # Projeto A3 - Sistema de Mini Mercado
+INTEGRANTES: JOÃO VICTOR SILVA DOS SANTOS; FRANQUILANE DE OLIVEIRA FERNANDES: 
+RA:826219206;826226776
 
 Sistema de terminal (console) em Java para gerenciar produtos, clientes, compras e estoque de um mini mercado.
 
